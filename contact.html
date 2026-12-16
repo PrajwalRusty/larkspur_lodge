@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Questions, bookings, and feedback are always welcome">
+  <title>Larkspur Lake Lodge | Contact Us</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="banner banner-contact">
+    <p class="site-name">Larkspur Lake Lodge</p>
+    <h1>Contact us</h1>
+    <p class="tagline">Questions, bookings, and feedback are always welcome</p>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="services.html">Support Services</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="content">
+    <div class="content-grid">
+      <section aria-labelledby="formTitle">
+        <article class="form-card">
+          <h2 id="formTitle" style="margin-top:0">Send us a message</h2>
+          <p>Fields marked with * are required. Names and city are capitalized for you, and your e-mail and ZIP code are checked before sending.</p>
+
+          <form id="contactForm" novalidate>
+            <fieldset>
+              <legend>About you</legend>
+              <div class="form-row">
+                <div class="field">
+                  <label for="firstName">First name *</label>
+                  <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="lastName">Last name *</label>
+                  <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">E-mail address *</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone <span class="hint">(optional)</span></label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel">
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Where you are</legend>
+              <div class="form-row">
+                <div class="field">
+                  <label for="city">City *</label>
+                  <input type="text" id="city" name="city" autocomplete="address-level2" required>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="state">State *</label>
+                  <select id="state" name="state" autocomplete="address-level1" required>
+              <option value="">Choose a state</option>
+              <option value="AL">AL</option>
+              <option value="AK">AK</option>
+              <option value="AZ">AZ</option>
+              <option value="AR">AR</option>
+              <option value="CA">CA</option>
+              <option value="CO">CO</option>
+              <option value="CT">CT</option>
+              <option value="DE">DE</option>
+              <option value="DC">DC</option>
+              <option value="FL">FL</option>
+              <option value="GA">GA</option>
+              <option value="HI">HI</option>
+              <option value="ID">ID</option>
+              <option value="IL">IL</option>
+              <option value="IN">IN</option>
+              <option value="IA">IA</option>
+              <option value="KS">KS</option>
+              <option value="KY">KY</option>
+              <option value="LA">LA</option>
+              <option value="ME">ME</option>
+              <option value="MD">MD</option>
+              <option value="MA">MA</option>
+              <option value="MI">MI</option>
+              <option value="MN">MN</option>
+              <option value="MS">MS</option>
+              <option value="MO">MO</option>
+              <option value="MT">MT</option>
+              <option value="NE">NE</option>
+              <option value="NV">NV</option>
+              <option value="NH">NH</option>
+              <option value="NJ">NJ</option>
+              <option value="NM">NM</option>
+              <option value="NY">NY</option>
+              <option value="NC">NC</option>
+              <option value="ND">ND</option>
+              <option value="OH">OH</option>
+              <option value="OK">OK</option>
+              <option value="OR">OR</option>
+              <option value="PA">PA</option>
+              <option value="RI">RI</option>
+              <option value="SC">SC</option>
+              <option value="SD">SD</option>
+              <option value="TN">TN</option>
+              <option value="TX">TX</option>
+              <option value="UT">UT</option>
+              <option value="VT">VT</option>
+              <option value="VA">VA</option>
+              <option value="WA">WA</option>
+              <option value="WV">WV</option>
+              <option value="WI">WI</option>
+              <option value="WY">WY</option>
+                  </select>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="zip">ZIP code *</label>
+                  <input type="text" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" required>
+                  <p class="error-msg" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your message</legend>
+              <div class="field">
+                <label for="topic">Topic *</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Choose a topic</option>
+                  <option value="booking">Booking a room</option>
+                  <option value="activities">Lessons and competitions</option>
+                  <option value="services">Support services</option>
+                  <option value="other">Something else</option>
+                </select>
+                <p class="error-msg" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required></textarea>
+                <p class="error-msg" aria-live="polite"></p>
+              </div>
+              <div class="field checkbox-field">
+                <input type="checkbox" id="news" name="news">
+                <label for="news">Send me seasonal news and offers</label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit">Send message</button>
+              <button type="reset" class="secondary">Clear form</button>
+            </div>
+          </form>
+
+          <div id="formResult" role="status" aria-live="polite" hidden></div>
+        </article>
+      </section>
+
+      <aside class="panel" aria-labelledby="reach">
+        <h2 id="reach">Other ways to reach us</h2>
+        <dl class="facts">
+          <dt>Phone</dt><dd>207-555-0142</dd>
+          <dt>Address</dt><dd>214 Larkspur Road<br>Alder Creek, ME 04000</dd>
+          <dt>Front desk</dt><dd>Daily, 7:00 am to 10:00 pm</dd>
+        </dl>
+        <p>See <a href="services.html">support services</a> for shuttle and dining hours.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>Larkspur Lake Lodge</h2>
+        <p>214 Larkspur Road<br>Alder Creek, ME 04000<br>Phone: 207-555-0142</p>
+      </section>
+      <section>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="services.html">Support Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Front desk hours</h2>
+        <p>Daily, 7:00 am to 10:00 pm<br>Emergency line open 24 hours</p>
+      </section>
+    </div>
+    <small>&copy; 2026 Larkspur Lake Lodge. A student project created for a web development course.</small>
+  </footer>
+  <script src="js/contact.js"></script>
+</body>
+</html>
